@@ -1,0 +1,9 @@
+test,result
+"T2 complete calls: written by the chat template, read back by the parser unchanged",755 of 755 calls
+"T3 rejected calls: written back into the next prompt, read as the same broken call",184 of 194 calls
+"T4 rejected calls: exactly reproduced by one missing closing <|""|>",190 of 194 calls
+T5 the same calls with the token put back: all parameters present,187 of 190 calls
+raw replies the parser did not read as tool calls (all 33 notebook runs),60 replies
+"of those, edit_file calls once only the character after call is corrected",37 calls
+"of those, a parameter missing, strings opened with <|""|>",4 calls
+"of those, a parameter missing, plain quotes and no <|""|>",1 call

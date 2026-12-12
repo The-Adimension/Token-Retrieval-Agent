@@ -1,0 +1,10 @@
+measure,value
+task runs (nine single-agent 31B runs),306 task runs
+identical resends of a rejected call,127 calls
+identical resends rejected again,127 calls
+minutes generating rejected edit calls,41 min
+minutes of agent time,1122 min
+tasks with runs both with and without a rejected edit,26 tasks
+"of those, solved more often without a rejected edit",9 tasks
+"of those, solved more often with a rejected edit",1 task
+sign test p (test chosen after the runs),0.021

@@ -1,0 +1,11 @@
+item,value
+chat_template.jinja sha256,94899c0f917d93f6fe81c95744d1e8ddab2d21d39228d2e4aec1fb2a25bff413
+tokenizer.json sha256,cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f
+vllm/tool_parsers/gemma4_tool_parser.py v0.19.1 sha256 (first 16),682b2152b76c031d
+"token id of <|""|>",52
+"token id of "",",827
+"token id of `,",8347
+vllm,0.19.1
+swegemma,0.2.11
+adk-submission,0.2.13
+model,gemma-4-31b-it-qat-w4a16-ct

@@ -1,0 +1,4 @@
+agent,runs,task_runs,tool_calls,edit_or_write_calls,rejected_missing_or_unknown_parameter,rejected_with_next_parameter_name_inside_a_value,character_before_name_backtick,character_before_name_double_quote,character_before_name_other,rejected_with_a_code_line_as_parameter_name,next_edit_call_after_a_rejected_one,next_edit_call_identical,identical_and_rejected_again,next_edit_call_complete,longest_identical_rejected_streak
+v3,run 18,34 task runs,817 calls,97 calls,38 calls,36 calls,25 calls,10 calls,1 call,16 calls,31 calls,21 calls,21 calls,8 calls,7 calls
+Budget-Fit,runs 19 29 31,102 task runs,2378 calls,458 calls,83 calls,81 calls,56 calls,10 calls,15 calls,42 calls,75 calls,54 calls,54 calls,13 calls,22 calls
+v4,runs 20 30 32,102 task runs,2277 calls,394 calls,73 calls,73 calls,62 calls,8 calls,3 calls,37 calls,55 calls,41 calls,41 calls,12 calls,7 calls
