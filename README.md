@@ -118,7 +118,6 @@ It finds every trace file and cleans each one in memory. It writes counts only, 
 | [`notebooks/diagnosis-replay.ipynb`](notebooks/diagnosis-replay.ipynb) | the diagnosis notebook, as run on Kaggle |
 | [`results/`](results/) | counts behind the replay and loop tables |
 | [`WRITEUP.md`](WRITEUP.md) | the full report, every table |
-| [`kaggle/KAGGLE-NOTE.md`](kaggle/KAGGLE-NOTE.md) | the short version for Kaggle |
 
 ## Reported before me
 
