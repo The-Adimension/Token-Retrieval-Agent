@@ -116,6 +116,7 @@ It finds every trace file and cleans each one in memory. It writes counts only, 
 | [`runtime/replay/gemma4_replay.py`](runtime/replay/gemma4_replay.py) | the diagnosis module |
 | [`runtime/tests/`](runtime/tests/) | 8 tests of the skill's script |
 | [`notebooks/diagnosis-replay.ipynb`](notebooks/diagnosis-replay.ipynb) | the diagnosis notebook, as run on Kaggle |
+| [`gemma4-deva-token-replay`](https://www.kaggle.com/code/habanwer/gemma4-deva-token-replay) | the token replay, a public Kaggle notebook on CPU |
 | [`results/`](results/) | counts behind the replay and loop tables |
 | [`WRITEUP.md`](WRITEUP.md) | the full report, every table |
 
@@ -134,6 +135,7 @@ Kai and the vLLM issue place the fault in the parser. The replay here finds the 
 - **The 31B's own token ids at a break.** My 31B runs stored parsed arguments only. In those runs, the character just before the break was a backtick 143 times, a double quote 28 times and something else 19 times.
 - **Why** the model writes a quote where the delimiter belongs, and whether tuning changes the score: Krijgsman's adapter removed the slips without a Kaggle gain.
 - **How far this goes.** These are 34 tasks from two repositories, in my own notebooks rather than on Kaggle's scorer.
+- **Other tools.** The same fusion reaches `read_file`: in 113 of 231 failed reads across 27 runs, the other arguments were fused into the file path, and such a call passes the argument check ([Calls report](https://github.com/The-Adimension/4DEVA-Gemma-4-Developer-Agent/blob/main/full_reports/Calls/WRITEUP.md)). The replay here covers edit and write calls only.
 
 ## Not published
 

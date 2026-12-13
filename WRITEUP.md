@@ -175,4 +175,4 @@ Every distinct 31B string that has another parameter after it, by its last chara
 | letter or digit | 1,488 | 1 |
 | closing bracket | 396 | 0 |
 
-The notebook and the analysis code are under review and not yet in this repository.
+The token replay is a public Kaggle notebook that runs on CPU from the run notebooks' outputs: [gemma4-deva-token-replay](https://www.kaggle.com/code/habanwer/gemma4-deva-token-replay). With Kaggle API credentials added as notebook secrets, it reads all 33 runs at the versions listed in it; without them, it reads the 27 runs Kaggle attaches, at their latest version. The Colab notebook is not published.
